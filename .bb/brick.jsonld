@@ -1,0 +1,35 @@
+{
+  "@context": {
+    "@vocab": "https://schema.org/",
+    "dcat": "http://www.w3.org/ns/dcat#",
+    "dcterms": "http://purl.org/dc/terms/",
+    "cheminf": "http://semanticscience.org/resource/",
+    "obo": "http://purl.obolibrary.org/obo/"
+  },
+  "@type": "dcat:Dataset",
+  "name": "bigsoldb-solubility-dataset",
+  "description": "BigSolDB v.2.0 contains 103,944 experimentally measured solubility values of 1,448 organic compounds in 213 different solvents. It is a comprehensive resource for multi-solvent solubility modeling and cheminformatics.",
+  "keywords": ["solubility", "chemistry", "organic compounds", "cheminformatics"],
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "dateCreated": "2026-01-29",
+  "version": "1.0.0",
+  "creator": {
+    "@type": "Organization",
+    "name": "BioBricks.ai"
+  },
+  "distribution": [
+    {
+      "@type": "dcat:Distribution",
+      "name": "data.parquet",
+      "contentUrl": "brick/data.parquet",
+      "encodingFormat": "application/x-parquet"
+    }
+  ],
+  "measurementTechnique": "Experimental solubility measurement",
+  "variableMeasured": [
+    {
+      "@type": "PropertyValue",
+      "name": "Solubility"
+    }
+  ]
+}

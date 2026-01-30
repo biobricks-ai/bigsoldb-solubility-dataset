@@ -1,0 +1,13 @@
+{
+  "@context": {
+    "@vocab": "https://schema.org/",
+    "dcterms": "http://purl.org/dc/terms/"
+  },
+  "@type": "DataDownload",
+  "name": "BigSolDB 2.0: Comprehensive Multi-Solvent Solubility Dataset",
+  "url": "https://zenodo.org/records/15094979/files/BigSolDBv2.0.csv?download=1",
+  "dateAccessed": "2026-01-29",
+  "dcterms:source": "https://zenodo.org/records/15094979",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "citation": "BigSolDB 2.0: A Comprehensive Dataset of Solubility Values for Organic Compounds in Organic Solvents and Water at Various Temperatures. (2025). Zenodo. https://doi.org/10.5281/zenodo.15094979"
+}

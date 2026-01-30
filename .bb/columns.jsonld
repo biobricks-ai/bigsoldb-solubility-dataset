@@ -1,0 +1,77 @@
+{
+  "@context": {
+    "@vocab": "https://schema.org/",
+    "cheminf": "http://semanticscience.org/resource/",
+    "obo": "http://purl.obolibrary.org/obo/",
+    "qudt": "http://qudt.org/schema/qudt/"
+  },
+  "columns": [
+    {
+      "name": "smiles_solute",
+      "@type": "cheminf:CHEMINF_000018",
+      "description": "Canonical SMILES string of the solute",
+      "dataType": "string"
+    },
+    {
+      "name": "temperature_k",
+      "@type": "obo:PATO_0000146",
+      "description": "Temperature",
+      "unitCode": "K",
+      "dataType": "float"
+    },
+    {
+      "name": "solvent",
+      "description": "Name of the solvent",
+      "dataType": "string"
+    },
+    {
+      "name": "smiles_solvent",
+      "@type": "cheminf:CHEMINF_000018",
+      "description": "Canonical SMILES string of the solvent",
+      "dataType": "string"
+    },
+    {
+      "name": "solubility_mole_fraction",
+      "description": "Solubility expressed as mole fraction",
+      "dataType": "float"
+    },
+    {
+      "name": "solubility_mol_l",
+      "description": "Solubility expressed in mol/L",
+      "unitCode": "mol/L",
+      "dataType": "float"
+    },
+    {
+      "name": "logs_mol_l",
+      "description": "Logarithm of solubility in mol/L",
+      "unitCode": "Log(mol/L)",
+      "dataType": "float"
+    },
+    {
+      "name": "compound_name",
+      "description": "Name of the solute compound",
+      "dataType": "string"
+    },
+    {
+      "name": "cas",
+      "@type": "cheminf:CHEMINF_000446",
+      "description": "CAS Registry Number of the solute",
+      "dataType": "string"
+    },
+    {
+      "name": "pubchem_cid",
+      "description": "PubChem Compound ID of the solute",
+      "dataType": "integer"
+    },
+    {
+      "name": "fda_approved",
+      "description": "FDA approval status (Yes/No)",
+      "dataType": "string"
+    },
+    {
+      "name": "source",
+      "description": "DOI or source reference for the measurement",
+      "dataType": "string"
+    }
+  ]
+}

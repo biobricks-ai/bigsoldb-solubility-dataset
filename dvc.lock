@@ -1,0 +1,30 @@
+schema: '2.0'
+stages:
+  download:
+    cmd: python stages/01_download.py
+    deps:
+    - path: stages/01_download.py
+      hash: md5
+      md5: b4b72d39f8ebd3c02bdeeaa4c2633b07
+      size: 469
+    outs:
+    - path: download/BigSolDBv2.0.csv
+      hash: md5
+      md5: 1e6d8a510387746e9faab5f39dc46317
+      size: 18280116
+  build:
+    cmd: python stages/02_build.py
+    deps:
+    - path: download/BigSolDBv2.0.csv
+      hash: md5
+      md5: 1e6d8a510387746e9faab5f39dc46317
+      size: 18280116
+    - path: stages/02_build.py
+      hash: md5
+      md5: 2b879bb3e274a3642c5b9b07272eae6f
+      size: 728
+    outs:
+    - path: brick/data.parquet
+      hash: md5
+      md5: 47f3653bf2bb0231f59ae98a054d3d6b
+      size: 3014114
